@@ -1,0 +1,89 @@
+.home-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--mortlab-soft);
+  padding: 24px;
+}
+
+.home-panel {
+  background: var(--mortlab-white);
+  border: 1px solid var(--mortlab-border);
+  border-radius: 16px;
+  padding: 36px 32px;
+  text-align: center;
+  max-width: 480px;
+  width: 100%;
+}
+
+.home-topbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 4px;
+}
+
+.home-title {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--mortlab-primary-strong);
+}
+
+.home-text {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: var(--mortlab-muted);
+}
+
+.home-campos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.home-campo-btn {
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--mortlab-primary-strong);
+  background: var(--mortlab-soft);
+  border: 0.5px solid var(--mortlab-border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.home-campo-btn:hover {
+  border-color: var(--mortlab-primary);
+  transform: translateY(-2px);
+}
+
+.home-add-campo {
+  margin: 18px auto 6px;
+}
+
+.home-explorar {
+  display: block;
+  width: 100%;
+  margin: 8px 0 18px;
+}
+
+.home-logout {
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mortlab-white);
+  background: var(--mortlab-primary);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.home-logout:hover {
+  background: var(--mortlab-primary-dark);
+}

@@ -1,0 +1,236 @@
+/* Estilos compartidos por las pantallas de login y registro. */
+
+.auth-screen {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--mortlab-white);
+  padding: 24px;
+  overflow: hidden;
+}
+
+/* Fondo decorativo: círculos planos (sin gradientes ni sombras). */
+.auth-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.auth-bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  display: block;
+}
+
+.auth-bg-circle--one {
+  width: 420px;
+  height: 420px;
+  background: var(--mortlab-soft);
+  top: -140px;
+  right: -120px;
+}
+
+.auth-bg-circle--two {
+  width: 300px;
+  height: 300px;
+  background: var(--mortlab-primary);
+  bottom: -110px;
+  left: -90px;
+  opacity: 0.12;
+}
+
+.auth-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+  background: var(--mortlab-white);
+  border: 1px solid var(--mortlab-border);
+  border-radius: 16px;
+  padding: 36px 32px 28px;
+  box-shadow: 0 8px 28px rgba(55, 138, 221, 0.12);
+  text-align: center;
+  animation: auth-card-in 0.45s ease-out both;
+}
+
+/* Animación de entrada: fade + slide hacia arriba. */
+@keyframes auth-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-card {
+    animation: none;
+  }
+}
+
+/* Logo circular de MORTLAB (imagen). */
+.mortlab-logo {
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mortlab-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.auth-title {
+  margin: 4px 0 2px;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--mortlab-text);
+}
+
+.auth-subtitle {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: var(--mortlab-muted);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+/* Dos campos en la misma fila. */
+.auth-row {
+  display: flex;
+  gap: 12px;
+}
+
+.auth-row .auth-field {
+  flex: 1;
+  min-width: 0;
+}
+
+.auth-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--mortlab-text);
+}
+
+.auth-field input,
+.auth-field select {
+  width: 100%;
+  padding: 11px 13px;
+  font-size: 14px;
+  border: 1px solid var(--mortlab-border);
+  border-radius: 10px;
+  background: var(--mortlab-soft);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  font-family: inherit;
+  color: var(--mortlab-text);
+}
+
+.auth-field input:focus,
+.auth-field select:focus {
+  border-color: var(--mortlab-primary);
+  box-shadow: 0 0 0 3px rgba(55, 138, 221, 0.18);
+  background: var(--mortlab-white);
+}
+
+/* Botón de acción principal (relleno celeste). */
+.auth-button {
+  margin-top: 6px;
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--mortlab-white);
+  background: var(--mortlab-primary);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.auth-button:hover:not(:disabled) {
+  background: var(--mortlab-primary-dark);
+}
+
+.auth-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--mortlab-error);
+}
+
+.auth-success {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--mortlab-primary-dark);
+}
+
+/* Separador con la palabra "o" al centro. */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+  color: var(--mortlab-muted);
+  font-size: 13px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--mortlab-border);
+}
+
+/* Botón "… con Google" (componente oficial centrado). */
+.auth-google {
+  display: flex;
+  justify-content: center;
+}
+
+/* Enlace alternativo al final (login ↔ registro). */
+.auth-alt {
+  margin: 18px 0 0;
+  font-size: 13px;
+  color: var(--mortlab-muted);
+}
+
+.auth-link {
+  color: var(--mortlab-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 420px) {
+  .auth-row {
+    flex-direction: column;
+    gap: 14px;
+  }
+}

@@ -1,0 +1,118 @@
+.campana {
+  position: relative;
+}
+
+.campana-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 0.5px solid var(--mortlab-border);
+  background: var(--mortlab-white);
+  color: var(--mortlab-primary-strong);
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.campana-btn:hover {
+  border-color: var(--mortlab-primary);
+}
+
+.campana-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: #d64545;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.campana-panel {
+  position: absolute;
+  right: 0;
+  top: 46px;
+  width: 300px;
+  max-height: 360px;
+  overflow-y: auto;
+  background: var(--mortlab-white);
+  border: 1px solid var(--mortlab-border);
+  border-radius: 12px;
+  padding: 12px;
+  z-index: 60;
+  box-shadow: 0 8px 24px rgba(24, 95, 165, 0.12);
+}
+
+.campana-titulo {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--mortlab-text);
+}
+
+.campana-vacio {
+  margin: 0;
+  font-size: 13px;
+  color: var(--mortlab-muted);
+}
+
+.campana-item {
+  border-top: 0.5px solid var(--mortlab-border);
+  padding: 10px 0;
+}
+
+.campana-item:first-of-type {
+  border-top: none;
+}
+
+.campana-item-texto {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--mortlab-text);
+  line-height: 1.4;
+}
+
+.campana-acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.campana-aceptar,
+.campana-rechazar {
+  flex: 1;
+  padding: 6px 0;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+
+.campana-aceptar {
+  background: var(--mortlab-primary);
+  color: #fff;
+}
+
+.campana-aceptar:hover {
+  background: var(--mortlab-primary-dark);
+}
+
+.campana-rechazar {
+  background: transparent;
+  color: var(--mortlab-muted);
+  border: 0.5px solid var(--mortlab-border);
+}
+
+.campana-rechazar:hover {
+  color: var(--mortlab-text);
+}

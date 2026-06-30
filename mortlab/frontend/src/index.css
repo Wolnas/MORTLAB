@@ -1,0 +1,33 @@
+:root {
+  /* Paleta MORTLAB · celeste agua */
+  --mortlab-primary: #378ADD;
+  --mortlab-primary-dark: #2f78c2;
+  --mortlab-primary-strong: #185FA5;
+  --mortlab-soft: #E6F1FB;
+  --mortlab-bubble-border: #B5D4F4;
+  --mortlab-bubble-selected: #D7E9FA;
+  --mortlab-white: #ffffff;
+  --mortlab-text: #1f2a37;
+  --mortlab-muted: #6b7280;
+  --mortlab-border: #d7e6f6;
+  --mortlab-error: #d64545;
+
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  color: var(--mortlab-text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--mortlab-white);
+}
